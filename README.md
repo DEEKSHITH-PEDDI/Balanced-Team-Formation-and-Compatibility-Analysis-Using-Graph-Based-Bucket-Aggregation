@@ -218,9 +218,9 @@ Example
 
 | Team | Member |
 |------|---------|
-| 1 | Alice |
-| 1 | Bob |
-| 2 | Charlie |
+| 1 | Member 1 |
+| 1 | Member 2 |
+| 2 | Member 3 |
 
 ---
 
